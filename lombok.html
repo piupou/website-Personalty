@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinasi Lombok</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      color: #333;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      height: 60vh;
+      background: url(img/lombok.webp) center/cover no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 0 3px 5px rgba(0,0,0,0.6);
+    }
+
+    .hero h1 {
+      font-size: 3em;
+    }
+
+    /* Content */
+    .container {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-top: 40px;
+      color: #ff9800;
+    }
+
+    p {
+      line-height: 1.7;
+      font-size: 1.05em;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    /* Paket Wisata */
+    .paket {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .paket-card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .paket-card h3 {
+      margin-bottom: 10px;
+      color: #333;
+    }
+
+    .paket-card .harga {
+      font-size: 1.3em;
+      color: #ff5722;
+      margin: 10px 0;
+    }
+
+    .btn-kembali {
+      display: inline-block;
+      margin-top: 40px;
+      background: #ff9800;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1.1em;
+      transition: 0.3s;
+    }
+
+    .btn-kembali:hover {
+      background: #e68900;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO SECTION -->
+  <div class="hero">
+    <h1>Destinasi Lombok</h1>
+  </div>
+
+  <div class="container">
+
+    <!-- DESKRIPSI -->
+    <h2>Tentang Lombok</h2>
+    <p>
+      Lombok adalah sebuah pulau di provinsi Nusa Tenggara Barat, Indonesia, 
+      yang terkenal dengan keindahan alamnya seperti pantai, gili, dan Gunung Rinjani. 
+      Pulau ini memiliki kekayaan budaya dan tradisi dari suku asli Sasak, dengan mayoritas penduduknya beragama Islam. Lombok dibagi menjadi lima wilayah administratif: Kota Mataram, Kabupaten Lombok Barat, Lombok Tengah, 
+      Lombok Timur, dan Lombok Utara
+    </p>
+
+    <!-- GALERI -->
+    <h2>Galeri Lombok</h2>
+    <div class="gallery">
+      <img src="img/lombok1.jpg">
+      <img src="img/lombok2.jpg">
+      <img src="img/lombok3.jpeg">
+      <img src="img/lombok4.jpg">
+    </div>
+
+    <!-- PAKET WISATA -->
+    <h2>Paket Wisata lombok</h2>
+    <div class="paket">
+
+      <div class="paket-card">
+        <h3>Paket Bali 3 Hari 2 Malam</h3>
+        <p>Kunjungan ke Kuta, Uluwatu, Tanah Lot dan Pantai Pandawa.</p>
+        <div class="harga">Rp 2.200.000</div>
+      </div>
+
+      <div class="paket-card">
+        <h3>Paket lombok 4 Hari 3 Malam</h3>
+        <p>Termasuk Ubud, Monkey Forest, Kintamani, dan Private Tour.</p>
+        <div class="harga">Rp 3.100.000</div>
+      </div>
+
+      <div class="paket-card">
+        <h3>Paket Honeymoon lombok</h3>
+        <p>Pengalaman romantis di resort mewah + candle light dinner.</p>
+        <div class="harga">Rp 4.500.000</div>
+      </div>
+
+    </div>
+
+    <!-- TOMBOL KEMBALI -->
+    <a href="index.html" class="btn-kembali">⬅ Kembali ke Halaman Utama</a>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wisata Nusantara - Jelajahi Indonesia</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Video background -->
+  <video autoplay muted loop id="bg-video">
+    <source src="img/oke.mp4" type="video/mp4">
+    Browser Anda tidak mendukung video.
+  </video>
+
+  <!-- Navigasi -->
+  <nav>
+    <div class="logo">🌴 Wisata Nusantara</div>
+    <ul>
+      <li><a href="#home">Beranda</a></li>
+      <li><a href="#destinasi">Destinasi</a></li>
+      <li><a href="#pemesanan">Pemesanan</a></li>
+      <li><a href="#kontak">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <!-- Beranda -->
+  <header id="home">
+    <h1>Temukan Keindahan Alam Indonesia</h1>
+    <p>Petualangan tak terlupakan menanti Anda.</p>
+    <a href="#pemesanan" class="btn">Pesan Sekarang</a>
+  </header>
+
+  <section id="destinasi">
+  <video autoplay muted loop class="bg-video-section">
+    <source src="img/destinasi.mp4" type="video/mp4">
+  </video>
+
+  <div class="section-content">
+    <h2>Destinasi Populer</h2>
+
+    <div class="grid">
+
+      <!-- Bali -->
+      <a href="bali.html" class="card">
+        <img src="img/bali.jpg" alt="Bali">
+        <h3>Bali</h3>
+        <p>Pantai eksotis, budaya yang kaya, dan suasana tropis yang memikat.</p>
+      </a>
+
+      <!-- Lombok -->
+      <a href="lombok.html" class="card">
+        <img src="img/lombok.webp" alt="Lombok">
+        <h3>Lombok</h3>
+        <p>Gunung Rinjani dan Gili Islands menunggu petualanganmu.</p>
+      </a>
+
+      <!-- Raja Ampat -->
+      <a href="raja_ampat.html" class="card">
+        <img src="img/raja_ampat.webp" alt="Raja Ampat">
+        <h3>Raja Ampat</h3>
+        <p>Surga bawah laut terbaik di dunia dengan pemandangan spektakuler.</p>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Ulasan Pengunjung -->
+<section id="ulasan">
+  <!-- Video background Ulasan -->
+  <video autoplay muted loop class="bg-video-section">
+    <source src="New folder/ulasan.mp4" type="video/mp4">
+    Browser Anda tidak mendukung video.
+  </video>
+
+  <div class="section-content">
+    <h2>Ulasan Pengunjung</h2>
+    <div class="ulasan-grid">
+      <div class="ulasan-card">
+        <img src="https://randomuser.me/api/portraits/women/1.jpg" alt="Rina" class="ulasan-img">
+        <p>"Pengalaman luar biasa! Bali sungguh memukau."</p>
+        <div class="rating">★★★★★</div>
+        <h4>- Rina, Jakarta</h4>
+      </div>
+      <div class="ulasan-card">
+        <img src="https://randomuser.me/api/portraits/men/2.jpg" alt="Agus" class="ulasan-img">
+        <p>"Pemandangan Raja Ampat tak tertandingi. Sangat direkomendasikan!"</p>
+        <div class="rating">★★★★★</div>
+        <h4>- Agus, Surabaya</h4>
+      </div>
+      <div class="ulasan-card">
+        <img src="https://randomuser.me/api/portraits/women/3.jpg" alt="Sari" class="ulasan-img">
+        <p>"Lombok sangat indah dan tenang. Layanan wisata memuaskan."</p>
+        <div class="rating">★★★★★</div>
+        <h4>- Sari, Bandung</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Pemesanan -->
+  <section id="pemesanan">
+    <h2>Form Pemesanan</h2>
+    <form>
+      <label>Nama Lengkap</label>
+      <input type="text" placeholder="Masukkan nama Anda" required>
+
+      <label>Email</label>
+      <input type="email" placeholder="Masukkan email Anda" required>
+
+      <label>Tanggal Keberangkatan</label>
+      <input type="date" required>
+
+      <label>Tujuan Wisata</label>
+      <select required>
+        <option value="">Pilih Tujuan</option>
+        <option>Bali</option>
+        <option>Lombok</option>
+        <option>Raja Ampat</option>
+      </select>
+
+      <label>Catatan Tambahan</label>
+      <textarea rows="3" placeholder="Opsional..."></textarea>
+
+      <button type="submit">Kirim Pemesanan</button>
+    </form>
+  </section>
+  <!-- Kontak -->
+ <section id="kontak">
+  <h2>Hubungi Kami</h2>
+  <div class="kontak-info">
+    <span>📍 Jakarta, Indonesia</span>
+    <span>📞 +62 812-3456-7890</span>
+    <span>📧 info@wisatanusantara.com</span>
+  </div>
+</section>
+
+  <footer>
+    <p>© 2025 Wisata Nusantara. Semua Hak Dilindungi.</p>
+  </footer>
+</body>
+</script>
+</html>
+
+

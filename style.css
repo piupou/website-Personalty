@@ -1,0 +1,404 @@
+/* =========================================================
+   RESET DASAR
+========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+/* =========================================================
+   VIDEO BACKGROUND
+========================================================= */
+#bg-video {
+  position: fixed;
+  top: 0; 
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(60%);
+  z-index: -1;
+}
+
+/* =========================================================
+   NAVBAR
+========================================================= */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 5;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 40px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+}
+
+nav .logo {
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00b894;
+}
+
+/* =========================================================
+   HERO SECTION
+========================================================= */
+header {
+  height: 85vh;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+}
+
+header h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.3em;
+  margin-bottom: 30px;
+}
+
+.btn {
+  background: #00b894;
+  color: white;
+
+  padding: 12px 25px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #019870;
+}
+
+/* =========================================================
+   DESTINASI GRID
+========================================================= */
+#destinasi {
+  position: relative;
+
+  padding: 40px 20px;
+  text-align: center;
+  overflow: hidden;
+
+  background: transparent;
+  z-index: 1;
+}
+
+#destinasi h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  gap: 30px;
+  padding: 0 10px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* CARD */
+.card {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(6px);
+
+  border-radius: 15px;
+  overflow: hidden;
+
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid rgba(255, 255, 255, 0);
+}
+
+.card h3 {
+  margin: 15px 0 10px;
+  font-size: 1.2em;
+  color: #222;
+}
+
+.card p {
+  padding: 0 15px 20px;
+  font-size: 0.95em;
+  line-height: 1.4em;
+  color: #444;
+}
+
+/* =========================================================
+   PEMESANAN
+========================================================= */
+#pemesanan {
+  position: relative;
+
+  padding: 80px 20px;
+  color: white;
+  text-align: center;
+
+  background-attachment: fixed;
+}
+
+#pemesanan h2 {
+  margin-bottom: 30px;
+  font-size: 2em;
+}
+
+form {
+  width: 100%;
+  max-width: 400px;
+
+  margin: auto;
+  padding: 30px;
+
+  background: rgba(247, 246, 246, 0);
+  border-radius: 10px;
+
+  text-align: left;
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+
+  border: none;
+  border-radius: 5px;
+  font-size: 1em;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+
+  background: #00b894;
+  color: white;
+
+  border: none;
+  border-radius: 5px;
+
+  cursor: pointer;
+  font-size: 1em;
+}
+
+form button:hover {
+  background: #019870;
+}
+
+/* =========================================================
+   ULASAN PENGUNJUNG
+========================================================= */
+#ulasan {
+  position: relative;
+
+  padding: 80px 20px;
+  text-align: center;
+
+  background: transparent;
+  overflow: hidden;
+  z-index: 1;
+}
+
+#ulasan .bg-video-section {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  opacity: 0.55;
+  z-index: -1;
+}
+
+.section-content {
+  position: relative;
+  z-index: 2;
+}
+
+#ulasan h2 {
+  font-size: 2.4em;
+  margin-bottom: 45px;
+  color: white;
+
+  text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+/* RATING */
+.rating {
+  color: gold;
+  font-size: 20px;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 5px rgba(0,0,0,0.4);
+}
+
+/* CAROUSEL ULASAN */
+.ulasan-grid {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+  scroll-snap-type: x mandatory;
+}
+
+.ulasan-grid::-webkit-scrollbar {
+  height: 8px;
+}
+
+.ulasan-grid::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.3);
+  border-radius: 10px;
+}
+
+.ulasan-card {
+  min-width: 260px;
+
+  padding: 25px;
+  border-radius: 12px;
+
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(8px);
+
+  scroll-snap-align: center;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  transition: 0.4s ease;
+
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s forwards;
+}
+
+.ulasan-card:nth-child(1) { animation-delay: 0.2s; }
+.ulasan-card:nth-child(2) { animation-delay: 0.4s; }
+.ulasan-card:nth-child(3) { animation-delay: 0.6s; }
+
+.ulasan-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.35);
+}
+
+.ulasan-img {
+  width: 70px;
+  height: 70px;
+
+  margin-bottom: 15px;
+
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ff9800;
+}
+
+.ulasan-card p {
+  font-size: 0.95em;
+  font-style: italic;
+  margin-bottom: 12px;
+
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+}
+
+.ulasan-card h4 {
+  font-size: 1em;
+  margin-top: 8px;
+  color: #ffd27f;
+}
+
+/* =========================================================
+   ANIMASI
+========================================================= */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* kontak */
+#kontak .kontak-info {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  font-size: 1.1em;
+  color: #e0f7f1;
+  text-shadow: 0 1px 3px rgba(252, 250, 250, 0.014);
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+@media (max-width: 768px) {
+
+  header h1 {
+    font-size: 2em;
+  }
+
+  nav {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 10px;
+  }
+}
